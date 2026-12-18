@@ -2,7 +2,9 @@
 
 **Zachary Fritz — Independent Researcher, AXIOM Engine Research**
 
-December 2026 | Research announcement
+Discovery: December 17, 2026.
+
+Research announcement
 
 ## Abstract
 I report a two-coloring of the triples of a 102-element set with no monochromatic five-element subset. Internal exhaustive computational checks reported zero defects. If the retained construction is valid, it establishes R(5,5;3) ≥ 103.
